@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="shell reading-page">
+	<div class="archive-intro">
+		<div>
+			<p class="eyebrow">CADERNO / ARQUIVO</p>
+			<h1>{{ section.title }}</h1>
+			<p class="lede">{{ section.description }}</p>
+		</div>
+		<button type="button" class="image-trigger image-icon image-icon--xxl" data-image-full="{{ get_url(path='images/icon.png') }}" aria-label="Ampliar ícone do caderno">
+			<img src="{{ get_url(path='images/icon.png') }}" alt="Monograma de Reinhardt com elementos de tecnologia e conhecimento" width="1200" height="1200">
+		</button>
+	</div>
+
+	<div class="post-list">
+		{% for page in section.pages %}
+		<article class="post-card">
+			<div class="mono muted">{{ page.date | date(format="%d.%m.%Y") }} / ARTIGO</div>
+			<h2><a href="{{ page.permalink }}">{{ page.title }} ↗</a></h2>
+			<p>{{ page.description }}</p>
+		</article>
+		{% endfor %}
+	</div>
+</div>
+{% endblock content %}

@@ -1,0 +1,8 @@
+{
+  "name": "blood",
+  "scopeName": "source.blood",
+  "fileTypes": [
+    "blood"
+  ],
+  "patterns": []
+}
