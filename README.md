@@ -21,7 +21,7 @@ O feed RSS é gerado em `public/rss.xml` e inclui artigos publicados com data. O
 
 ## Publicação no GitHub Pages
 
-O workflow em `.github/workflows/deploy.yml` usa Zola 0.23.6, executa os testes de componentes, gera o site e publica `public/` no GitHub Pages. Ele roda a cada push na `main` e também pode ser iniciado manualmente pela aba **Actions**, em **Publicar no GitHub Pages** → **Run workflow**. Se o build ou os testes falharem, o deploy não acontece.
+O workflow em `.github/workflows/deploy.yml` usa Zola 0.23.6 para verificar o conteúdo e os links internos, gerar o site e publicar `public/` no GitHub Pages. Ele roda a cada push na `main` e também pode ser iniciado manualmente pela aba **Actions**, em **Publicar no GitHub Pages** → **Run workflow**. Se a verificação ou o build falhar, o deploy não acontece. Links externos ficam fora da verificação do CI.
 
 Para habilitar a publicação e o domínio:
 
@@ -74,7 +74,7 @@ Outros campos opcionais em `[extra]` são `meta_title`, `meta_description`, `can
 
 O `date` do artigo gera a data de publicação; `updated` gera a data de atualização quando informada. Nomes em `authors` do front matter substituem o autor padrão, e `author_name` permite um ajuste específico dos metadados. Tags de uma taxonomia `tags` configurada no Zola são incluídas como `article:tag`. Traduções existentes geram links alternativos. Valores vazios voltam aos padrões; uma imagem `http://` não é usada como capa.
 
-Para testar os casos de personalização, traduções, caracteres especiais e JSON-LD, execute `python3 tests/test_metadata.py`. O teste também roda no workflow de deploy. Depois da publicação, confira uma URL real em aplicativos de compartilhamento: eles podem guardar prévias em cache e recortar a imagem de maneiras diferentes.
+Depois da publicação, confira uma URL real em aplicativos de compartilhamento: eles podem guardar prévias em cache e recortar a imagem de maneiras diferentes.
 
 ## Widgets criados dinamicamente
 
