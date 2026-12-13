@@ -1,0 +1,22 @@
+base_url = "https://reinhardt.dev.br"
+title = "Reinhardt"
+description = "Um caderno técnico sobre código, sistemas e ideias."
+default_language = "pt-br"
+compile_sass = false
+build_search_index = false
+generate_feeds = true
+feed_filenames = ["rss.xml"]
+
+[markdown.highlighting]
+style = "class"
+light_theme = "github-light"
+dark_theme = "github-dark"
+extra_grammars = ["syntaxes/blood.json"]
+
+[extra]
+author = "Pablo Reinhardt"
+og_image = "images/icon.png"
+og_image_alt = "Monograma de Reinhardt com elementos de tecnologia e conhecimento."
+og_image_width = 1200
+og_image_height = 1200
+theme_color = "#f5f0eb"

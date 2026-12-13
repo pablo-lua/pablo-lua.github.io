@@ -1,0 +1,1066 @@
+{% extends "base.html" %}
+{% block extra_head %}
+<link rel="stylesheet" href="{{ get_url(path='css/lab.css') }}">
+{% endblock extra_head %}
+
+{% block extra_scripts %}
+<script src="{{ get_url(path='js/lab.js') }}" defer></script>
+{% endblock extra_scripts %}
+{% block content %}
+<div class="shell lab-layout">
+	<aside class="sidebar" aria-label="Índice do laboratório">
+		<div class="sidebar-title"><span class="status-dot"></span> ÍNDICE DO LABORATÓRIO <span>01—08</span></div>
+		<nav aria-label="Seções desta página">
+			<a href="#visao-geral"><span>01</span> Visão geral</a>
+			<a href="#cores"><span>02</span> Cores</a>
+			<a href="#contrastes"><span>02a</span> Contrastes</a>
+			<a href="#tipografia"><span>03</span> Tipografia</a>
+			<a href="#botoes"><span>04</span> Ações & estados</a>
+			<a href="#formularios"><span>05</span> Formulários</a>
+			<a href="#componentes"><span>06</span> Componentes</a>
+			<a href="#listas"><span>06a</span> Listas</a>
+			<a href="#demo"><span>06b</span> Demo</a>
+			<a href="#imagens"><span>06c</span> Imagens</a>
+			<a href="#dialogos"><span>07</span> Diálogos</a>
+			<a href="#tokens"><span>08</span> Variáveis</a>
+		</nav>
+		<div class="sidebar-note"><span class="mono">SOBRE ESTE ESPAÇO</span>
+			<p>Uma bancada para testar as peças antes de colocá-las no mundo.</p>
+			<a href="{{ get_url(path='blog/') }}">Ver o caderno ↗</a>
+		</div>
+	</aside>
+	<div class="lab-main">
+		<section class="hero" id="visao-geral">
+			<div class="hero-copy">
+				<p class="eyebrow"><span class="status-dot"></span> SISTEMA DE INTERFACE / 001</p>
+				<h1>Peças, detalhes <em>& possibilidades.</em></h1>
+				<p class="hero-description">Um pequeno laboratório para explorar os elementos que dão forma a este
+					espaço. Tudo em um só lugar, pronto para experimentar.</p>
+				<div class="hero-actions">
+					<a class="button primary" href="#cores">Explorar componentes <span aria-hidden="true">↘</span></a>
+					<a class="subtle-link" href="{{ get_url(path='blog/') }}">Ir para os artigos ↗</a>
+				</div>
+			</div>
+			<fieldset class="frame hero-frame">
+				<legend>ESTUDO / 01</legend>
+				<div class="diagram">
+					{% include "partials/surface.html" %}
+				</div>
+				<div class="frame-caption"><span>UMA PEÇA DE CADA VEZ</span><span>EST. 2026 <b>✳</b></span></div>
+			</fieldset>
+		</section>
+		<div class="intro-strip mono">
+			<span><i class="status-dot"></i> BANCADA DE COMPONENTES</span><span>ESTÁTICO · ACESSÍVEL · EM EVOLUÇÃO</span>
+		</div>
+		<section class="lab-section" id="cores">
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">02 / FUNDAMENTOS</p>
+					<h2>Cores<span class="accent">.</span></h2>
+					<p>Uma paleta suave, com espaço para respirar.</p>
+				</div>
+				<span class="section-index">PALETA / 01</span>
+			</div>
+			<fieldset class="frame">
+				<legend>PALETA PRINCIPAL</legend>
+				<div class="palette-grid">
+					<div class="swatch" data-color="--color-bg">
+						<span class="swatch-sample"></span><strong>Fundo</strong><code>--color-bg</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-paper">
+						<span class="swatch-sample"></span><strong>Papel</strong><code>--color-paper</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-surface">
+						<span class="swatch-sample"></span><strong>Areia</strong><code>--color-surface</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-rust-soft">
+						<span class="swatch-sample"></span><strong>Argila</strong><code>--color-rust-soft</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-sage-soft">
+						<span class="swatch-sample"></span><strong>Sálvia</strong><code>--color-sage-soft</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-blue-soft">
+						<span class="swatch-sample"></span><strong>Névoa</strong><code>--color-blue-soft</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-rust">
+						<span class="swatch-sample"></span><strong>Ferrugem</strong><code>--color-rust</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-ink">
+						<span class="swatch-sample"></span><strong>Tinta</strong><code>--color-ink</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-muted">
+						<span class="swatch-sample"></span><strong>Texto suave</strong><code>--color-muted</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-line">
+						<span class="swatch-sample"></span><strong>Contorno</strong><code>--color-line</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-gold-soft">
+						<span class="swatch-sample"></span><strong>Ouro suave</strong><code>--color-gold-soft</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-error">
+						<span class="swatch-sample"></span><strong>Erro</strong><code>--color-error</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-violet-soft">
+						<span class="swatch-sample"></span><strong>Violeta</strong><code>--color-violet-soft</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-teal-soft">
+						<span class="swatch-sample"></span><strong>Verde-água</strong><code>--color-teal-soft</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-orange-soft">
+						<span class="swatch-sample"></span><strong>Âmbar</strong><code>--color-orange-soft</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-slate-soft">
+						<span class="swatch-sample"></span><strong>Ardósia</strong><code>--color-slate-soft</code><small data-value>—</small>
+					</div>
+					<div class="swatch" data-color="--color-emphasis">
+						<span class="swatch-sample"></span><strong>Ênfase</strong><code>--color-emphasis</code><small data-value>—</small>
+					</div>
+				</div>
+			</fieldset>
+		</section>
+		<section class="lab-section" id="contrastes">
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">02A / VARIAÇÕES</p>
+					<h2>Contrastes<span class="accent">.</span></h2>
+					<p>Escurecimento progressivo do ferrugem para cada estado da interface.</p>
+				</div>
+				<span class="section-index">ESCALA / 01</span>
+			</div>
+			<fieldset class="frame">
+				<legend>FERRUGEM / ESCALA DE ESCURECIMENTO</legend>
+				<p class="caption">Mistura da cor base com preto em sRGB. Os mesmos tons são usados nos estados abaixo.
+				</p>
+				<div class="tone-grid spacing-top">
+					<div class="tone" data-color="--color-rust">
+						<span class="tone-sample"></span><strong>0% · padrão</strong><code>--color-rust</code><small data-value>—</small>
+					</div>
+					<div class="tone" data-color="--rust-dark-10">
+						<span class="tone-sample"></span><strong>10% · hover</strong><code>--rust-dark-10</code><small data-value>—</small>
+					</div>
+					<div class="tone" data-color="--rust-dark-20">
+						<span class="tone-sample"></span><strong>20% · pressionado</strong><code>--rust-dark-20</code><small data-value>—</small>
+					</div>
+					<div class="tone" data-color="--rust-dark-30">
+						<span class="tone-sample"></span><strong>30% · destaque forte</strong><code>--rust-dark-30</code><small data-value>—</small>
+					</div>
+				</div>
+				<div class="demo-row spacing-top">
+					<button type="button" class="button primary" data-notify="Escala de contraste acionada.">Experimente
+						passar e pressionar</button>
+				</div>
+			</fieldset>
+			<div class="subheading">
+				<h3>Legibilidade entre cores</h3>
+				<p>Razões calculadas a partir das cores reais da interface.</p>
+			</div>
+			<div class="contrast-grid">
+				<div class="contrast-card" data-foreground="--color-ink" data-background="--color-paper">
+					<span class="contrast-preview">Aa</span>
+					<div>
+						<strong>Texto / papel</strong><small data-ratio>Ative o JavaScript para calcular</small><span class="contrast-grade" data-grade>—</span>
+					</div>
+				</div>
+				<div class="contrast-card" data-foreground="--color-rust" data-background="--color-paper">
+					<span class="contrast-preview">Aa</span>
+					<div>
+						<strong>Ferrugem / papel</strong><small data-ratio>Ative o JavaScript para calcular</small><span class="contrast-grade" data-grade>—</span>
+					</div>
+				</div>
+				<div class="contrast-card" data-foreground="--color-ink" data-background="--color-sage-soft">
+					<span class="contrast-preview">Aa</span>
+					<div>
+						<strong>Texto / sálvia</strong><small data-ratio>Ative o JavaScript para calcular</small><span class="contrast-grade" data-grade>—</span>
+					</div>
+				</div>
+				<div class="contrast-card" data-foreground="--color-emphasis" data-background="--color-paper">
+					<span class="contrast-preview">Aa</span>
+					<div>
+						<strong>Ênfase / papel</strong><small data-ratio>Ative o JavaScript para calcular</small><span class="contrast-grade" data-grade>—</span>
+					</div>
+				</div>
+			</div>
+			<p class="caption">WCAG: AA para texto normal ≥ 4,5:1; AA para texto grande ≥ 3:1; AAA para texto normal ≥
+				7:1.</p>
+		</section>
+		<section class="lab-section" id="tipografia">
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">03 / VOZ VISUAL</p>
+					<h2>Tipografia<span class="accent">.</span></h2>
+					<p>Hierarquia clara para ideias grandes e pequenas.</p>
+				</div>
+				<span class="section-index">TIPO / 02</span>
+			</div>
+			<div class="two-columns">
+				<fieldset class="frame type-specimen">
+					<legend>NUNITO / INTERFACE</legend><span class="specimen-symbol">Aa<span>.</span></span>
+					<h3>Um bom começo.</h3>
+					<p>Títulos, rótulos, navegação e pequenos detalhes.</p>
+					<div class="specimen-alphabet">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj<br>0123456789 / &amp; ? !</div>
+				</fieldset>
+				<fieldset class="frame type-specimen">
+					<legend>TIMELESS SANS / LEITURA</legend>
+					<p class="body-specimen">As melhores ideias não precisam gritar. Precisam de espaço, clareza e tempo
+						para serem descobertas.</p>
+					<p class="reading-text">Uma fonte para textos mais longos, para as notas que merecem ser lidas com
+						calma e para as perguntas que ainda estão em aberto.</p>
+					<div class="specimen-alphabet">Regular / texto corrido · 1.75 de entrelinha</div>
+				</fieldset>
+			</div>
+			<fieldset class="frame">
+				<legend>DESTAQUES NO TEXTO</legend>
+				<p class="reading-text">Um parágrafo pode usar <strong>negrito para destacar uma ideia importante</strong> e <em>itálico para dar ênfase a uma expressão</em>, sem interromper a leitura.</p>
+				<p class="caption">Em Markdown, use <code>**negrito**</code> e <code>*itálico*</code>. Em outros contextos, use as classes <code>text-strong</code> e <code>text-emphasis</code>.</p>
+			</fieldset>
+			<div class="type-scale">
+				<div><span class="mono">H1 / TÍTULO</span><strong class="sample-h1">Ideias em construção.</strong></div>
+				<div><span class="mono">H2 / SEÇÃO</span><strong class="sample-h2">Do detalhe ao conjunto.</strong>
+				</div>
+				<div><span class="mono">H3 / SUBSEÇÃO</span><strong class="sample-h3">Uma peça de cada vez.</strong>
+				</div>
+				<div>
+					<span class="mono">CORPO / LEITURA</span><span class="reading-text">Conhecimento é uma forma de observar o mundo com mais cuidado.</span>
+				</div>
+			</div>
+		</section>
+		<section class="lab-section" id="botoes">
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">04 / INTERAÇÃO</p>
+					<h2>Ações & estados<span class="accent">.</span></h2>
+					<p>Pequenos convites para seguir em frente.</p>
+				</div>
+				<span class="section-index">CONTROLES / 03</span>
+			</div>
+			<fieldset class="frame">
+				<legend>BOTÕES & LINKS</legend>
+				<div class="demo-row">
+					<button class="button primary" type="button"
+						data-tooltip="Use para a ação principal de uma seção, como salvar ou continuar."
+						data-notify="Ação principal acionada.">Ação principal ↗</button>
+					<button class="button secondary" type="button"
+						data-tooltip="Use para ações alternativas, como cancelar ou voltar."
+						data-notify="Ação secundária acionada.">Secundário</button>
+					<button class="button ghost" type="button"
+						data-tooltip="Use para ações de menor destaque, como opções adicionais."
+						data-notify="Ação discreta acionada.">Discreto
+						→</button>
+					<span class="disabled-tip" tabindex="0" aria-label="Botão indisponível: use quando uma ação não puder ser realizada." data-tooltip="Use quando uma ação ainda não puder ser realizada; explique o motivo quando possível."><button class="button primary" type="button" disabled>Indisponível</button></span>
+				</div>
+				<p class="caption">Clique em um botão para ver sua notificação.</p>
+				<div class="subheading">
+					<h3>Botões por intenção</h3>
+					<p>Passe o mouse ou use o teclado para ver quando usar.</p>
+				</div>
+				<div class="button-variants">
+					<div>
+						<button class="button intent-success" type="button" data-notify-variant="success"
+							data-tooltip="Use para confirmar uma operação concluída ou aprovar uma solicitação."
+							data-notify="Ação de confirmação acionada.">Confirmar
+							✓</button>
+						<small>Confirmar ou aprovar</small>
+					</div>
+					<div>
+						<button class="button intent-info" type="button" data-notify-variant="info"
+							data-tooltip="Use para mostrar detalhes ou fornecer informações adicionais."
+							data-notify="Ação de informação acionada.">Ver detalhes
+							ⓘ</button>
+						<small>Consultar informações</small>
+					</div>
+					<div>
+						<button class="button intent-warning" type="button" data-notify-variant="warning"
+							data-tooltip="Use para ações que exigem atenção ou uma decisão cuidadosa."
+							data-notify="Ação de atenção acionada.">Revisar !</button>
+						<small>Pedir atenção</small>
+					</div>
+					<div>
+						<button class="button intent-danger" type="button" data-notify-variant="danger"
+							data-tooltip="Use para ações destrutivas, como excluir; ofereça confirmação quando necessário."
+							data-notify="Demonstração de exclusão acionada; nada foi excluído.">Excluir
+							×</button>
+						<small>Ação destrutiva</small>
+					</div>
+					<div>
+						<button class="button intent-special" type="button" data-notify-variant="special"
+							data-tooltip="Use para destacar uma ação especial, como iniciar uma demonstração."
+							data-notify="Ação especial acionada.">Explorar ✦</button>
+						<small>Destacar uma ação</small>
+					</div>
+				</div>
+				<div class="subheading">
+					<h3>Links</h3>
+					<p>A cor muda quando um destino já foi visitado.</p>
+				</div>
+				<div class="demo-row">
+					<a class="inline-link link-arrow link-always-unvisited" href="{{ get_url(path='blog/') }}">Visitar
+						artigos</a>
+					<a class="inline-link link-arrow link-visited-example"
+						href="{{ get_url(path='blog/como-este-blog-foi-construido/') }}">Exemplo de link visitado</a>
+				</div>
+				<p class="caption">O primeiro link mantém a aparência de não visitado; o segundo demonstra a de um
+					endereço visitado.</p>
+			</fieldset>
+			<div class="two-columns spacing-top">
+				<fieldset class="frame">
+					<legend>ETIQUETAS / ESTADOS</legend>
+					<div class="demo-row">
+						<span class="badge rust">Em progresso</span><span class="badge sage">Concluído</span><span class="badge gold">Atenção</span><span class="badge blue">Informação</span><span class="badge outline">Rascunho</span><span class="badge violet">Em análise</span><span class="badge teal">Novo</span><span class="badge orange">Pausado</span><span class="badge error">Erro</span><span class="badge archived">Arquivado</span>
+					</div>
+				</fieldset>
+				<fieldset class="frame">
+					<legend>NAVEGAÇÃO / TRILHA</legend>
+					<nav aria-label="Exemplo de localização" class="breadcrumbs">
+						<a href="#visao-geral">Início</a><span>/</span>
+						<a href="#componentes">Laboratório</a><span>/</span><span aria-current="page">Widgets</span>
+					</nav>
+					<nav class="demo-tabs" aria-label="Exemplo de navegação">
+						<a href="#tipografia">Tipografia</a>
+						<a href="#formularios">Formulários</a>
+						<a href="#dialogos">Diálogos</a>
+					</nav>
+				</fieldset>
+			</div>
+		</section>
+		<section class="lab-section" id="formularios">
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">05 / ENTRADAS</p>
+					<h2>Formulários<span class="accent">.</span></h2>
+					<p>Campos simples, com contexto e estados claros.</p>
+				</div>
+				<span class="section-index">INPUTS / 04</span>
+			</div>
+			<form id="demo-form" class="demo-form">
+				<fieldset class="frame">
+					<legend>DETALHES DO EXPERIMENTO</legend>
+					<div class="form-grid">
+						<div class="field">
+							<label for="name">Nome</label>
+							<input id="name" name="name" type="text" placeholder="Como podemos chamar?" required>
+							<small>Um nome para este experimento.</small>
+						</div>
+						<div class="field">
+							<label for="email">E-mail</label>
+							<input id="email" name="email" type="email" placeholder="voce@exemplo.com" required>
+						</div>
+						<div class="field">
+							<label for="search">Busca</label>
+							<input id="search" type="search" placeholder="Buscar um assunto...">
+						</div>
+						<div class="field">
+							<label for="date">Data</label>
+							<input id="date" type="date">
+						</div>
+						<div class="field">
+							<label for="topic">Assunto</label>
+							<select id="topic">
+								<option value="">Selecione uma opção</option>
+								<option>Rust</option>
+								<option>Design</option>
+								<option>Sistemas</option>
+							</select>
+						</div>
+						<div class="field">
+							<label for="interests">Interesses</label>
+							<select id="interests" name="interests" multiple placeholder="Selecione um ou mais">
+								<option value="codigo" selected>Código</option>
+								<option value="design">Design</option>
+								<option value="dados" selected>Dados</option>
+								<option value="infraestrutura">Infraestrutura</option>
+								<option value="pesquisa">Pesquisa</option>
+								<option value="sistemas">Sistemas</option>
+							</select><small>Selecione vários assuntos e remova os que quiser.</small>
+						</div>
+						<div class="field">
+							<label for="disabled-input">Campo indisponível</label>
+							<input id="disabled-input" value="Ainda não disponível" disabled>
+						</div>
+						<div class="field full">
+							<label for="readonly-input">Somente leitura</label>
+							<input id="readonly-input" value="LAB-2026-001" readonly aria-describedby="readonly-help">
+							<small id="readonly-help">Este valor pode ser selecionado e copiado, mas não editado.</small>
+						</div>
+						<div class="field full">
+							<label for="message">Observações</label>
+							<textarea id="message" rows="3" placeholder="Uma ideia, pergunta ou anotação..."></textarea>
+						</div>
+						<div class="field full">
+							<label for="error-example">Exemplo de erro</label>
+							<input id="error-example" value="valor incorreto" aria-invalid="true"
+								aria-describedby="error-message">
+							<small class="error-text" id="error-message">Confira o valor informado. Este é apenas um exemplo.</small>
+						</div>
+					</div>
+				</fieldset>
+				<div class="two-columns spacing-top">
+					<fieldset class="frame">
+						<legend>ESCOLHAS</legend>
+						<div class="choice-list">
+							<label>
+								<input type="checkbox" checked> Receber
+								atualizações
+							</label>
+							<label>
+								<input type="checkbox"> Guardar como
+								favorito
+							</label>
+							<label>
+								<input type="radio" name="frequency" checked> Notas
+								ocasionais
+							</label>
+							<label>
+								<input type="radio" name="frequency"> Resumo mensal
+							</label>
+						</div>
+					</fieldset>
+					<fieldset class="frame">
+						<legend>INTERRUPTORES</legend>
+						<div class="switch-list">
+							<label class="switch-row" for="switch-one">
+								<span><strong>Modo de leitura</strong><small>Uma preferência de exemplo.</small></span>
+								<input id="switch-one" type="checkbox" role="switch" class="switch" checked>
+							</label>
+							<label class="switch-row" for="switch-two">
+								<span><strong>Novidades</strong><small>Ativar ou desativar.</small></span>
+								<input id="switch-two" type="checkbox" role="switch" class="switch">
+							</label>
+							<label class="switch-row" for="switch-disabled">
+								<span><strong>Em breve</strong><small>Controle indisponível.</small></span>
+								<input id="switch-disabled" type="checkbox" role="switch" class="switch" disabled>
+							</label>
+						</div>
+					</fieldset>
+				</div>
+				<div class="form-actions">
+					<button class="button primary" type="submit">Testar formulário
+						↗</button>
+					<button class="button secondary" type="reset">Limpar</button>
+					<span id="form-feedback" class="feedback" role="status">Demonstração local: nenhum dado é enviado.</span>
+				</div>
+			</form>
+		</section>
+		<section class="lab-section" id="componentes">
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">06 / BLOCOS</p>
+					<h2>Componentes<span class="accent">.</span></h2>
+					<p>Partes independentes que se encaixam naturalmente.</p>
+				</div>
+				<span class="section-index">WIDGETS / 05</span>
+			</div>
+			<div class="two-columns">
+				<fieldset class="frame" data-progress-widget>
+					<legend>PROGRESSO</legend>
+					<div class="progress-heading">
+						<label for="progress-demo">Construindo o
+							experimento</label>
+						<output id="progress-output" data-progress-output for="progress-demo">65%</output>
+					</div>
+					<progress id="progress-demo" data-progress-bar value="65" max="100">65%</progress>
+					<div class="progress-controls">
+						<button class="button secondary small" type="button" data-progress="-10">− 10%</button>
+						<button class="button secondary small" type="button" data-progress="10">+ 10%</button>
+					</div>
+					<p class="caption">Um passo de cada vez, até chegar lá.</p>
+				</fieldset>
+				<fieldset class="frame">
+					<legend>AVISOS</legend>
+					<div class="notice"><strong>Uma pequena observação</strong>
+						<p>Algumas ideias precisam de um pouco mais de contexto.</p>
+					</div>
+					<div class="notice sage-notice"><strong>Tudo certo por aqui</strong>
+						<p>Os detalhes estão prontos para a próxima etapa.</p>
+					</div>
+					<div class="notice orange-notice"><strong>Em preparação</strong>
+						<p>Este exemplo usa a cor âmbar da paleta.</p>
+					</div>
+				</fieldset>
+			</div>
+			<div class="two-columns spacing-top">
+				<article class="post-card">
+					<div class="card-top"><span class="badge rust">NOTA TÉCNICA</span><span class="mono">01 / 01</span>
+					</div>
+					<h3>Como este blog foi construído.</h3>
+					<p>As escolhas, os ajustes e as peças que deram forma ao site.</p>
+					<div class="card-bottom">
+						<span class="mono">EXEMPLO · LEITURA</span>
+						<a href="{{ get_url(path='blog/como-este-blog-foi-construido/') }}">Ler artigo ↗</a>
+					</div>
+				</article>
+				<fieldset class="frame">
+					<legend>EXPANDIR / RECOLHER</legend>
+					<details>
+						<summary>Como funciona este laboratório?</summary>
+						<div class="details-content">
+							<p>Esta página reúne componentes e estados reais para inspeção e experimentação.</p>
+						</div>
+					</details>
+					<details>
+						<summary>Onde estão os artigos?</summary>
+						<div class="details-content">
+							<p>O <a class="inline-link" href="{{ get_url(path='blog/') }}">caderno</a> tem uma listagem
+								e um artigo de exemplo.</p>
+						</div>
+					</details>
+				</fieldset>
+			</div>
+			<div class="two-columns spacing-top">
+				<fieldset class="frame">
+					<legend>LISTAS & CITAÇÃO</legend>
+					<ul class="demo-list">
+						<li>Observar os detalhes</li>
+						<li>Construir com intenção</li>
+						<li>Deixar espaço para evoluir</li>
+					</ul>
+					<blockquote>“A simplicidade é o último grau de sofisticação.”<cite>— uma nota para lembrar</cite>
+					</blockquote>
+				</fieldset>
+				<fieldset class="frame">
+					<legend>CÓDIGO / RUST</legend>
+					{{ "```rust\nfn contar_palavras(texto: &str) -> usize {\n    texto.split_whitespace().count()\n}\n\nlet total = contar_palavras(\"um caderno de ideias\");\nprintln!(\"{total} palavras\");\n```\n" | markdown | safe }}
+					<p class="caption">Realce de sintaxe pelo Giallo, integrado ao Zola.</p>
+				</fieldset>
+			</div>
+			<fieldset class="frame spacing-top">
+				<legend>VITRINE / LINGUAGENS</legend>
+				<p class="caption">Selecione uma linguagem para ver um exemplo e testar a quebra de linha e a cópia.</p>
+				<div class="code-gallery spacing-top" data-code-language-gallery data-code-language-default="rust">
+					<div class="field code-gallery-select">
+						<label for="language-example">Linguagem</label>
+						<select id="language-example" data-code-language-select disabled></select>
+					</div>
+
+					<div data-code-language-sources>
+						{{ load_data(path="static/examples/vitrine.md") | markdown | safe }}
+					</div>
+				</div>
+			</fieldset>
+			<fieldset class="frame spacing-top">
+				<legend>TABELA / DADOS</legend>
+				<div class="table-wrap">
+					<table>
+						<thead>
+							<tr>
+								<th>Elemento</th>
+								<th>Categoria</th>
+								<th>Estado</th>
+								<th>Observação</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>Paleta</td>
+								<td>Fundamentos</td>
+								<td><span class="badge sage">Pronto</span></td>
+								<td>Suave e legível</td>
+							</tr>
+							<tr>
+								<td>Diálogo</td>
+								<td>Interação</td>
+								<td><span class="badge sage">Pronto</span></td>
+								<td>Elemento nativo</td>
+							</tr>
+							<tr>
+								<td>Novas ideias</td>
+								<td>Laboratório</td>
+								<td><span class="badge rust">Em progresso</span></td>
+								<td>Sempre há espaço</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</fieldset>
+		</section>
+		<section class="lab-section" id="listas">
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">06A / ESTRUTURAS</p>
+					<h2>Listas & trajetórias<span class="accent">.</span></h2>
+					<p>Uma forma de organizar acontecimentos, percursos e ideias.</p>
+				</div>
+				<span class="section-index">LISTAS / 01</span>
+			</div>
+			<div class="frame tabs" data-tabs>
+				<nav class="tabs-nav" aria-label="Exemplos de listas">
+					<button type="button" class="tabs-button" data-tab aria-controls="exemplo-timeline"
+						aria-pressed="true">Timeline</button>
+					<button type="button" class="tabs-button" data-tab aria-controls="exemplo-lista-vertical"
+						aria-pressed="false">Lista
+						vertical</button>
+					<button type="button" class="tabs-button" data-tab aria-controls="exemplo-listas"
+						aria-pressed="false">Listas aninhadas</button>
+				</nav>
+				<section class="tabs-panel" id="exemplo-timeline" data-tab-panel>
+					<div class="tab-panel-heading">
+						<div>
+							<p class="eyebrow">01 / UMA LINHA NO TEMPO</p>
+							<h3>Um percurso em construção</h3>
+							<p>Marcos organizados lado a lado. Role horizontalmente para explorar.</p>
+						</div>
+						<span class="badge rust">4 MARCOS</span>
+					</div>
+					<div class="timeline-scroll" aria-label="Linha do tempo horizontal; role para ver os marcos">
+						<ol class="timeline-horizontal">
+							<li>
+								<time datetime="2022">2022</time>
+								<h4>Primeiras ideias</h4>
+								<p>Curiosidade, anotações e os primeiros experimentos.</p>
+								<span class="badge outline">Início</span>
+							</li>
+							<li>
+								<time datetime="2023">2023</time>
+								<h4>Aprender fazendo</h4>
+								<p>Projetos pequenos ganham forma e novas perguntas surgem.</p>
+								<span class="badge sage">Exploração</span>
+							</li>
+							<li>
+								<time datetime="2024">2024</time>
+								<h4>Construir sistemas</h4>
+								<p>O foco passa para ferramentas, dados e soluções compartilhadas.</p>
+								<span class="badge blue">Construção</span>
+							</li>
+							<li>
+								<time datetime="2026">2026</time>
+								<h4>Próximos passos</h4>
+								<p>Novas ideias seguem em desenvolvimento.</p>
+								<span class="badge violet">Em andamento</span>
+							</li>
+						</ol>
+					</div>
+				</section>
+				<section class="tabs-panel" id="exemplo-lista-vertical" data-tab-panel hidden>
+					<div class="tab-panel-heading">
+						<div>
+							<p class="eyebrow">02 / UMA LISTA EM LINHAS</p>
+							<h3>Experiências & projetos</h3>
+							<p>Uma lista vertical para agrupar períodos e atividades.</p>
+						</div>
+						<span class="badge teal">EXEMPLO</span>
+					</div>
+					<ol class="timeline-list">
+						<li>
+							<div class="timeline-list-heading">
+								<h4>Oficina Aurora</h4><span>· Projeto independente</span>
+							</div>
+							<div class="timeline-list-row"><span>Desenvolvimento de ferramentas</span>
+								<time>2025 —
+									Atualmente</time>
+							</div>
+						</li>
+						<li>
+							<div class="timeline-list-heading">
+								<h4>Laboratório Horizonte</h4><span>· Experimento colaborativo</span>
+							</div>
+							<div class="timeline-list-row"><span>Pesquisa e prototipagem</span>
+								<time>2023 — 2025</time>
+							</div>
+							<div class="timeline-list-row"><span>Estudos de interface</span>
+								<time>2022 — 2023</time>
+							</div>
+						</li>
+						<li>
+							<div class="timeline-list-heading">
+								<h4>Caderno de ideias</h4><span>· Projeto pessoal</span>
+							</div>
+							<div class="timeline-list-row"><span>Notas e experimentos</span>
+								<time>2021 — 2022</time>
+							</div>
+						</li>
+					</ol>
+				</section>
+				<section class="tabs-panel" id="exemplo-listas" data-tab-panel hidden>
+					<div class="tab-panel-heading">
+						<div>
+							<p class="eyebrow">03 / HIERARQUIA</p>
+							<h3>Listas & níveis</h3>
+							<p>Itens ordenados e agrupamentos para detalhar uma ideia.</p>
+						</div>
+						<span class="badge violet">EXEMPLO</span>
+					</div>
+					<div class="two-columns list-examples">
+						<div>
+							<h4>Lista ordenada</h4>
+							<ol class="structured-list">
+								<li>Observar o problema</li>
+								<li>Experimentar soluções</li>
+								<li>Revisar os resultados</li>
+								<li>Compartilhar o aprendizado</li>
+							</ol>
+						</div>
+						<div>
+							<h4>Lista aninhada</h4>
+							<ul class="structured-list">
+								<li>Fundamentos<ul>
+										<li>Cores e contraste</li>
+										<li>Tipografia e espaço</li>
+									</ul>
+								</li>
+								<li>Componentes<ul>
+										<li>Navegação</li>
+										<li>Conteúdo e formulários</li>
+									</ul>
+								</li>
+								<li>Experimentos</li>
+							</ul>
+						</div>
+					</div>
+				</section>
+			</div>
+		</section>
+		<section class="lab-section" id="demo">
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">06B / INTERATIVO</p>
+					<h2>Demo de etapas<span class="accent">.</span></h2>
+					<p>Uma pequena experiência para explorar no seu ritmo, aqui ou em um diálogo.</p>
+				</div>
+				<span class="section-index">ETAPAS / 01</span>
+			</div>
+			{% <step_demo id="step-demo" title="Uma ideia de cada vez" eyebrow="DEMO / RUST EM PEQUENOS PASSOS" description="Use os botões ou as setas do teclado enquanto a Demo estiver em foco."> %}
+			<section class="demo-step" data-demo-step>
+				<div class="demo-step-heading">
+					<div>
+						<p class="eyebrow">ETAPA 01 / COMEÇO</p>
+						<h4>Uma mensagem</h4>
+					</div>
+					<span class="badge teal">Primeiro passo</span>
+				</div>
+				{{ load_data(path="static/examples/etapa-01.md") | markdown | safe }}
+				<div class="demo-observation"><strong>Observação</strong>
+					<p>Começamos guardando uma frase e exibindo o resultado no terminal.</p>
+				</div>
+			</section>
+			<section class="demo-step" data-demo-step hidden>
+				<div class="demo-step-heading">
+					<div>
+						<p class="eyebrow">ETAPA 02 / CONSTRUÇÃO</p>
+						<h4>Uma função reutilizável</h4>
+					</div>
+					<span class="badge violet">Em análise</span>
+				</div>
+				{{ load_data(path="static/examples/etapa-02.md") | markdown | safe }}
+				<div class="demo-observation"><strong>Observação</strong>
+					<p>Uma função reúne a ideia para que possamos usá-la novamente com outros nomes.</p>
+				</div>
+			</section>
+			<section class="demo-step" data-demo-step hidden>
+				<div class="demo-step-heading">
+					<div>
+						<p class="eyebrow">ETAPA 03 / CONTEXTO</p>
+						<h4>Um novo olhar</h4>
+					</div>
+					<span class="badge sage">Concluído</span>
+				</div>
+				<div class="demo-step-media">
+					{{ load_data(path="static/examples/etapa-03.md") | markdown | safe }}
+					<figure class="demo-figure">
+						<button type="button" class="image-trigger"
+							data-image-full="https://picsum.photos/id/1015/1600/900"
+							aria-label="Ampliar imagem da etapa">
+							<img src="https://picsum.photos/id/1015/640/360" width="640" height="360"
+								alt="Paisagem de montanhas e rio" loading="lazy">
+							<span class="image-zoom" aria-hidden="true">↗</span>
+						</button>
+						<figcaption>Imagem de apoio / Lorem Picsum</figcaption>
+					</figure>
+				</div>
+				<div class="demo-observation"><strong>Observação</strong>
+					<p>Uma etapa também pode reunir código e uma imagem para dar contexto à ideia.</p>
+				</div>
+			</section>
+			{% </step_demo> %}
+		</section>
+		<section class="lab-section" id="imagens">
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">06C / IMAGENS & DICAS</p>
+					<h2>Imagens<span class="accent">.</span></h2>
+					<p>Vários formatos, uma visualização ampliada e pequenos detalhes sob demanda.</p>
+				</div>
+				<span class="section-index">MÍDIA / 06</span>
+			</div>
+			<fieldset class="frame">
+				<legend>GALERIA / LOREM PICSUM</legend>
+				<p class="caption">Clique em uma imagem para ampliá-la. As imagens de exemplo são fornecidas pelo Lorem
+					Picsum.</p>
+				<div class="image-gallery spacing-top">
+					<figure class="image-card">
+						<button type="button" class="image-trigger image-square"
+							data-image-full="https://picsum.photos/id/1018/1200/1200"
+							aria-label="Ampliar imagem quadrada">
+							<img src="https://picsum.photos/id/1018/320/320" width="320" height="320"
+								alt="Paisagem de montanhas em formato quadrado" loading="lazy">
+							<span class="image-zoom" aria-hidden="true">↗</span>
+						</button>
+						<figcaption><strong>Quadrada</strong><span>320 × 320</span></figcaption>
+					</figure>
+					<figure class="image-card">
+						<button type="button" class="image-trigger image-portrait"
+							data-image-full="https://picsum.photos/id/1025/1000/1400"
+							aria-label="Ampliar imagem vertical">
+							<img src="https://picsum.photos/id/1025/320/448" width="320" height="448"
+								alt="Cachorro em formato vertical" loading="lazy">
+							<span class="image-zoom" aria-hidden="true">↗</span>
+						</button>
+						<figcaption><strong>Vertical</strong><span>320 × 448</span></figcaption>
+					</figure>
+					<figure class="image-card image-card-wide">
+						<button type="button" class="image-trigger image-landscape"
+							data-image-full="https://picsum.photos/id/1015/1600/900"
+							aria-label="Ampliar imagem horizontal">
+							<img src="https://picsum.photos/id/1015/800/450" width="800" height="450"
+								alt="Paisagem de montanhas e rio em formato horizontal" loading="lazy">
+							<span class="image-zoom" aria-hidden="true">↗</span>
+						</button>
+						<figcaption><strong>Horizontal</strong><span>800 × 450</span></figcaption>
+					</figure>
+					<figure class="image-card image-card-wide">
+						<button type="button" class="image-trigger image-panorama"
+							data-image-full="https://picsum.photos/id/1039/1800/600"
+							aria-label="Ampliar imagem panorâmica">
+							<img src="https://picsum.photos/id/1039/900/300" width="900" height="300"
+								alt="Fotografia de exemplo em formato panorâmico" loading="lazy">
+							<span class="image-zoom" aria-hidden="true">↗</span>
+						</button>
+						<figcaption><strong>Panorâmica</strong><span>900 × 300</span></figcaption>
+					</figure>
+				</div>
+			</fieldset>
+			<fieldset class="frame spacing-top">
+				<legend>IMAGENS CIRCULARES / ÍCONES</legend>
+				<p class="caption">Ícones de imagem em tamanhos diferentes. Clique para ampliar.</p>
+				<div class="image-icon-showcase spacing-top">
+					<figure>
+						<button type="button" class="image-trigger image-icon image-icon--xs"
+							data-image-full="https://picsum.photos/id/1025/800/800"
+							aria-label="Ampliar ícone de 32 pixels">
+							<img src="https://picsum.photos/id/1025/64/64" width="64" height="64" alt="Cachorro"
+								loading="lazy">
+						</button>
+						<figcaption>32 px</figcaption>
+					</figure>
+					<figure>
+						<button type="button" class="image-trigger image-icon image-icon--sm"
+							data-image-full="https://picsum.photos/id/1018/800/800"
+							aria-label="Ampliar ícone de 48 pixels">
+							<img src="https://picsum.photos/id/1018/96/96" width="96" height="96"
+								alt="Paisagem de montanhas" loading="lazy">
+						</button>
+						<figcaption>48 px</figcaption>
+					</figure>
+					<figure>
+						<button type="button" class="image-trigger image-icon image-icon--md"
+							data-image-full="https://picsum.photos/id/1015/800/800"
+							aria-label="Ampliar ícone de 72 pixels">
+							<img src="https://picsum.photos/id/1015/144/144" width="144" height="144"
+								alt="Paisagem de montanhas e rio" loading="lazy">
+						</button>
+						<figcaption>72 px</figcaption>
+					</figure>
+					<figure>
+						<button type="button" class="image-trigger image-icon image-icon--lg"
+							data-image-full="https://picsum.photos/id/1039/800/800"
+							aria-label="Ampliar ícone de 104 pixels">
+							<img src="https://picsum.photos/id/1039/208/208" width="208" height="208"
+								alt="Fotografia de exemplo" loading="lazy">
+						</button>
+						<figcaption>104 px</figcaption>
+					</figure>
+					<figure>
+						<button type="button" class="image-trigger image-icon image-icon--xl"
+							data-image-full="https://picsum.photos/id/237/800/800"
+							aria-label="Ampliar ícone de 144 pixels">
+							<img src="https://picsum.photos/id/237/288/288" width="288" height="288"
+								alt="Cachorro preto" loading="lazy">
+						</button>
+						<figcaption>144 px</figcaption>
+					</figure>
+					<figure>
+						<button type="button" class="image-trigger image-icon image-icon--xxl"
+							data-image-full="{{ get_url(path='images/icon.png') }}"
+							aria-label="Ampliar ícone de até 300 pixels">
+							<img src="{{ get_url(path='images/icon.png') }}" width="1200" height="1200"
+								alt="Monograma de Reinhardt com elementos de tecnologia e conhecimento" loading="lazy">
+						</button>
+						<figcaption>Até 300 px</figcaption>
+					</figure>
+				</div>
+			</fieldset>
+			<div class="two-columns spacing-top">
+				<fieldset class="frame media-preview-frame">
+					<legend>TIPPY / PRÉVIA</legend>
+					<p class="widget-copy">Uma pequena prévia aparece ao passar o mouse ou ao focar no botão.</p>
+					<button class="button secondary" type="button" data-tippy-image
+						data-tooltip-template="tippy-image-template">Ver prévia da imagem ↗</button>
+				</fieldset>
+				<fieldset class="frame media-actions-frame">
+					<legend>TIPPY / AÇÕES</legend>
+					<p class="widget-copy">Uma dica interativa, com espaço para ações e navegação por teclado.</p>
+					<span class="popover-anchor"><button class="button secondary" type="button" data-tippy-actions data-tooltip-template="tippy-actions-template" data-tooltip-interactive data-tooltip-label="Ações da imagem" aria-expanded="false">Abrir ações ⌄</button></span>
+					<p class="feedback" id="image-action-feedback" role="status">Nenhuma ação escolhida.</p>
+				</fieldset>
+			</div>
+			<template id="tippy-image-template">
+				<div class="tippy-image-content">
+					<img src="https://picsum.photos/id/1018/360/220" width="360" height="220"
+						alt="Prévia de uma paisagem de montanhas" loading="lazy">
+					<strong>Um recorte da paisagem</strong><span>Prévia em 360 × 220 pixels.</span>
+				</div>
+			</template>
+			<template id="tippy-actions-template">
+				<div class="tippy-actions-content"><strong>Escolha uma ação</strong>
+					<p>Uma pequena demonstração de botões dentro do Tippy.</p>
+					<div class="tippy-actions">
+						<button class="button secondary small" type="button"
+							data-image-action="Imagem salva nos favoritos de demonstração.">Favoritar</button>
+						<button class="button primary small" type="button"
+							data-image-action="Imagem marcada para explorar depois.">Explorar depois</button>
+					</div>
+				</div>
+			</template>
+
+		</section>
+		<section class="lab-section" id="dialogos">
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">07 / CAMADAS</p>
+					<h2>Diálogos<span class="accent">.</span></h2>
+					<p>Para momentos que precisam de atenção.</p>
+				</div>
+				<span class="section-index">DIALOG / 06</span>
+			</div>
+			<fieldset class="frame dialog-demo">
+				<legend>MODAL NATIVO</legend>
+				<div><strong>Uma conversa por vez.</strong>
+					<p>Uma demonstração do elemento <code>&lt;dialog&gt;</code>, com suporte a teclado.</p>
+				</div>
+				<div class="dialog-demo-actions">
+					<button class="button primary" type="button" data-open-dialog="example-dialog">Abrir diálogo ↗
+					</button>
+					<button class="button secondary" type="button" data-open-dialog="navigation-dialog">Abrir diálogo
+						com abas ↗</button>
+				</div>
+			</fieldset>
+			<dialog id="example-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+				<div class="dialog-header"><span class="eyebrow">LABORATÓRIO / DIÁLOGO</span>
+					<button class="icon-button" type="button" data-close-dialog aria-label="Fechar diálogo">×</button>
+				</div>
+				<h3 id="dialog-title">Uma pausa para os detalhes<span class="accent">.</span></h3>
+				<p id="dialog-description">Este é um diálogo nativo. Você pode fechá-lo pelo botão, pela tecla Escape ou
+					clicando fora da janela.</p>
+				<fieldset class="frame">
+					<legend>LEMBRETE</legend>
+					<p>Os melhores componentes são simples de entender e confortáveis de usar.</p>
+					<div class="field spacing-top">
+						<label for="dialog-topic">Assunto do diálogo</label>
+						<select id="dialog-topic" name="dialog-topic">
+							<option value="">Selecione uma opção</option>
+							<option value="acessibilidade">Acessibilidade</option>
+							<option value="animacao">Animação</option>
+							<option value="arquitetura">Arquitetura</option>
+							<option value="busca">Busca</option>
+							<option value="codigo">Código</option>
+							<option value="componentes">Componentes</option>
+							<option value="conteudo">Conteúdo</option>
+							<option value="contraste">Contraste</option>
+							<option value="dados">Dados</option>
+							<option value="desempenho">Desempenho</option>
+							<option value="documentacao">Documentação</option>
+							<option value="formularios">Formulários</option>
+							<option value="imagens">Imagens</option>
+							<option value="integracao">Integração</option>
+							<option value="interface">Interface</option>
+							<option value="internacionalizacao">Internacionalização</option>
+							<option value="navegacao">Navegação</option>
+							<option value="notificacoes">Notificações</option>
+							<option value="responsividade">Responsividade</option>
+							<option value="seguranca">Segurança</option>
+							<option value="temas">Temas</option>
+							<option value="testes">Testes</option>
+							<option value="tipografia">Tipografia</option>
+						</select><small>Um select também funciona dentro do diálogo.</small>
+					</div>
+				</fieldset>
+				<div class="dialog-actions">
+					<button class="button secondary" type="button" data-close-dialog>Fechar</button>
+					<button class="button primary" type="button" data-close-dialog>Entendi ✓</button>
+				</div>
+			</dialog>
+			<dialog id="navigation-dialog" class="navigation-dialog" aria-labelledby="navigation-dialog-title">
+				<div class="dialog-header"><span class="eyebrow">LABORATÓRIO / NAVEGAÇÃO</span>
+					<button class="icon-button" type="button" data-close-dialog aria-label="Fechar diálogo com abas">×
+					</button>
+				</div>
+				<h3 id="navigation-dialog-title">Uma conversa em partes<span class="accent">.</span></h3>
+				<p>Um diálogo com navegação interna para organizar informações.</p>
+				<div class="tabs dialog-tabs" data-tabs>
+					<nav class="tabs-nav" aria-label="Seções do diálogo">
+						<button type="button" class="tabs-button" data-tab aria-controls="dialog-tab-overview"
+							aria-pressed="true">Visão geral</button>
+						<button type="button" class="tabs-button" data-tab aria-controls="dialog-tab-details"
+							aria-pressed="false">Detalhes</button>
+						<button type="button" class="tabs-button" data-tab aria-controls="dialog-tab-actions"
+							aria-pressed="false">Ações</button>
+					</nav>
+					<section id="dialog-tab-overview" class="tabs-panel" data-tab-panel>
+						<h4>Bem-vindo à demonstração</h4>
+						<p>Use as abas para explorar o conteúdo sem sair do diálogo.</p>
+					</section>
+					<section id="dialog-tab-details" class="tabs-panel" data-tab-panel hidden>
+						<h4>Um detalhe de cada vez</h4>
+						<p>As seções mantêm o conteúdo organizado e podem ter tamanhos diferentes.</p>
+						<span class="badge violet">Exemplo interativo</span>
+					</section>
+					<section id="dialog-tab-actions" class="tabs-panel" data-tab-panel hidden>
+						<h4>Experimente uma ação</h4>
+						<p>As notificações também funcionam dentro de um diálogo.</p>
+						<button class="button intent-success" type="button"
+							data-notify="Preferência de demonstração salva." data-notify-variant="success">Salvar
+							exemplo ✓</button>
+					</section>
+				</div>
+				<div class="dialog-actions">
+					<button class="button secondary" type="button" data-close-dialog>Fechar</button>
+				</div>
+			</dialog>
+		</section>
+		<section class="lab-section" id="tokens">
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">08 / BASTIDORES</p>
+					<h2>Variáveis<span class="accent">.</span></h2>
+					<p>As medidas e escolhas que mantêm tudo no mesmo ritmo.</p>
+				</div>
+				<span class="section-index">TOKENS / 07</span>
+			</div>
+			<fieldset class="frame">
+				<legend>PROPRIEDADES CSS</legend>
+				<div class="token-grid">
+					<div data-token="--space-1"><code>--space-1</code><span data-value>—</span></div>
+					<div data-token="--space-2"><code>--space-2</code><span data-value>—</span></div>
+					<div data-token="--space-3"><code>--space-3</code><span data-value>—</span></div>
+					<div data-token="--space-4"><code>--space-4</code><span data-value>—</span></div>
+					<div data-token="--space-5"><code>--space-5</code><span data-value>—</span></div>
+					<div data-token="--radius-sm"><code>--radius-sm</code><span data-value>—</span></div>
+					<div data-token="--radius-md"><code>--radius-md</code><span data-value>—</span></div>
+					<div data-token="--radius-lg"><code>--radius-lg</code><span data-value>—</span></div>
+					<div data-token="--motion-short"><code>--motion-short</code><span data-value>—</span></div>
+					<div data-token="--motion-long"><code>--motion-long</code><span data-value>—</span></div>
+					<div data-token="--font-ui"><code>--font-ui</code><span data-value>—</span></div>
+					<div data-token="--font-reading"><code>--font-reading</code><span data-value>—</span></div>
+					<div data-token="--font-mono"><code>--font-mono</code><span data-value>—</span></div>
+				</div>
+			</fieldset>
+		</section>
+		<div class="closing-note">
+			<div>
+				<p class="eyebrow">FIM DA BANCADA / POR ENQUANTO</p>
+				<h2>O trabalho continua<span class="accent">.</span></h2>
+				<p>Uma coleção viva de ideias, detalhes e experimentos.</p>
+			</div>
+			<a class="button secondary" href="#visao-geral">Voltar ao início ↑</a>
+		</div>
+	</div>
+</div>
+{% endblock content %}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">PLR monogram</title>
+  <style>
+    @media (prefers-color-scheme: dark) { .mark { fill: #E49B77; } }
+  </style>
+  <g class="mark" fill="#A94B31" transform="translate(12 5)">
+    <path fill-rule="evenodd" d="M 164 78 H 237
+C 326 78 377 116 377 182
+C 377 248 326 284 240 284
+H 206 V 387 H 365 L 340 423 H 164 V 326
+C 139 359 109 402 88 423
+H 52 L 164 266 Z
+M 206 115 V 247 H 238
+C 302 247 335 226 335 182
+C 335 139 301 115 238 115 Z"/>
+    <circle cx="408" cy="405" r="18"/>
+  </g>
+</svg>

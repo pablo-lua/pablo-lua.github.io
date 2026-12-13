@@ -1,0 +1,107 @@
+/* Simulações e amostras exclusivas da página de demonstração. */
+
+a.link-visited-example {
+	color: var(--color-link-visited);
+}
+
+a.inline-link.link-always-unvisited, a.inline-link.link-always-unvisited:visited {
+	color: var(--color-rust);
+}
+
+a.inline-link.link-always-unvisited:hover, a.inline-link.link-always-unvisited:visited:hover {
+	color: var(--color-link-hover);
+}
+
+/* Amostras da vitrine, vinculadas aos tokens do tema. */
+
+[data-color="--color-bg"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-bg);
+}
+
+[data-color="--color-blue-soft"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-blue-soft);
+}
+
+[data-color="--color-error"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-error);
+}
+
+[data-color="--color-gold-soft"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-gold-soft);
+}
+
+[data-color="--color-ink"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-ink);
+}
+
+[data-color="--color-line"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-line);
+}
+
+[data-color="--color-muted"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-muted);
+}
+
+[data-color="--color-orange-soft"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-orange-soft);
+}
+
+[data-color="--color-paper"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-paper);
+}
+
+[data-color="--color-rust"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-rust);
+}
+
+[data-color="--color-rust-soft"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-rust-soft);
+}
+
+[data-color="--color-sage-soft"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-sage-soft);
+}
+
+[data-color="--color-slate-soft"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-slate-soft);
+}
+
+[data-color="--color-surface"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-surface);
+}
+
+[data-color="--color-teal-soft"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-teal-soft);
+}
+
+[data-color="--color-violet-soft"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--color-violet-soft);
+}
+
+[data-color="--rust-dark-10"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--rust-dark-10);
+}
+
+[data-color="--rust-dark-20"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--rust-dark-20);
+}
+
+[data-color="--rust-dark-30"] :is(.swatch-sample, .tone-sample) {
+	background-color: var(--rust-dark-30);
+}
+
+[data-foreground="--color-ink"] .contrast-preview {
+	color: var(--color-ink);
+}
+
+[data-foreground="--color-rust"] .contrast-preview {
+	color: var(--color-rust);
+}
+
+[data-background="--color-paper"] .contrast-preview {
+	background-color: var(--color-paper);
+}
+
+[data-background="--color-sage-soft"] .contrast-preview {
+	background-color: var(--color-sage-soft);
+}

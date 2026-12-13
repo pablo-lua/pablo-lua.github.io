@@ -1,0 +1,17 @@
+<dialog id="image-dialog" class="image-dialog" data-image-viewer aria-labelledby="image-dialog-title">
+	<div class="image-dialog-header">
+		<div>
+			<p class="eyebrow">GALERIA / VISUALIZAÇÃO</p>
+			<h3 id="image-dialog-title">Imagem ampliada</h3>
+		</div>
+		<button type="button" class="icon-button" data-close-dialog aria-label="Fechar imagem">×</button>
+	</div>
+
+	<div class="image-dialog-view">
+		<p id="image-dialog-loading" data-image-loading class="image-loading" role="status" hidden>Carregando imagem…</p>
+		<img id="image-dialog-image" data-image-viewer-image alt="" hidden>
+		<p id="image-dialog-error" data-image-error class="image-error" hidden>Não foi possível carregar a imagem ampliada.</p>
+	</div>
+
+	<p class="caption" id="image-dialog-caption" data-image-caption></p>
+</dialog>

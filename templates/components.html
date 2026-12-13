@@ -1,0 +1,42 @@
+{% component fieldset(title) %}
+<fieldset class="frame content-frame">
+	<legend>{{ title }}</legend>
+	<div class="prose">{{ body | markdown | safe }}</div>
+</fieldset>
+{% endcomponent fieldset %}
+
+{% component step_demo(id, title, description, eyebrow) %}
+<div data-step-demo-container>
+	<div data-step-demo-inline>
+		<div class="step-demo frame" id="{{ id }}" data-step-demo tabindex="0" aria-labelledby="{{ id }}-title" aria-describedby="{{ id }}-help">
+			<div class="step-demo-header">
+				<div>
+					<p class="eyebrow">{{ eyebrow }}</p>
+					<h3 id="{{ id }}-title">{{ title }}<span class="accent">.</span></h3>
+					<p id="{{ id }}-help" class="caption">{{ description }}</p>
+				</div>
+				<div class="step-demo-mode">
+					<button type="button" class="button secondary small" data-demo-open>Ampliar ↗</button>
+					<button type="button" class="icon-button" data-demo-close aria-label="Fechar modo diálogo" hidden>×</button>
+				</div>
+			</div>
+			<div class="step-demo-track">
+				<div class="step-demo-progress">
+					<label for="{{ id }}-progress">Progresso da Demo</label>
+					<output id="{{ id }}-output" data-demo-output for="{{ id }}-progress">0%</output>
+				</div>
+				<progress id="{{ id }}-progress" data-demo-progress value="0" max="100">0%</progress>
+			</div>
+			<div class="step-demo-content" aria-live="polite" aria-atomic="true">{{ body | safe }}</div>
+			<div class="step-demo-footer">
+				<button type="button" class="button secondary" data-demo-prev>← Anterior</button>
+				<span class="step-demo-counter" aria-live="polite" data-demo-counter>—</span>
+				<button type="button" class="button primary" data-demo-next>Próximo →</button>
+			</div>
+		</div>
+	</div>
+	<dialog class="step-demo-dialog" data-step-demo-dialog aria-labelledby="{{ id }}-title">
+		<div data-step-demo-dialog-slot></div>
+	</dialog>
+</div>
+{% endcomponent step_demo %}
